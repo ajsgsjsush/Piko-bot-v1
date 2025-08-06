@@ -1,0 +1,17 @@
+{
+  "lina-2006": {
+    "type": "developer",
+    "device": "",
+    "expires_at": "2052-12-21 01:04:35"
+  },
+  "user123": {
+    "type": "normal",
+    "device": "",
+    "expires_at": "2025-08-09 01:04:35"
+  },
+  "vipuser01": {
+    "type": "premium",
+    "device": "",
+    "expires_at": "2025-08-13 01:04:35"
+  }
+}
